@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0238-product-of-array-except-self) |
 | [0525-contiguous-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0525-contiguous-array) |
 | [0739-daily-temperatures](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0739-daily-temperatures) |
+| [0875-koko-eating-bananas](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0994-rotting-oranges) |
 ## Stack
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
+| [0875-koko-eating-bananas](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0875-koko-eating-bananas) |
 ## Union-Find
 |  |
 | ------- |
