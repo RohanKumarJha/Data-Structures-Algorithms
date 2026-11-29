@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0033-search-in-rotated-sorted-array) |
+| [0049-group-anagrams](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0074-search-a-2d-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
 | [0525-contiguous-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0525-contiguous-array) |
 ## String
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
@@ -56,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0049-group-anagrams) |
 ## Prefix Sum
 |  |
 | ------- |
