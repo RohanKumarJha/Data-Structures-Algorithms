@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0238-product-of-array-except-self) |
 | [0525-contiguous-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0525-contiguous-array) |
@@ -69,11 +70,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0994-rotting-oranges) |
 ## Binary Search
 |  |
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0200-number-of-islands) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -96,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
