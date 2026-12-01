@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0238-product-of-array-except-self) |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0525-contiguous-array) |
 | [0739-daily-temperatures](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0875-koko-eating-bananas) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0128-longest-consecutive-sequence) |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0525-contiguous-array) |
 ## String
 |  |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -114,12 +118,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
 | ------- |
@@ -140,4 +146,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
