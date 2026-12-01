@@ -6,10 +6,16 @@ class Solution {
             map.put(num, map.getOrDefault(num, 0) + 1);
         }
         PriorityQueue<Integer> pq = new PriorityQueue<>(
-            (a, b) -> Integer.compare(map.get(b), map.get(a))
+            (a, b) -> Integer.compare(map.get(a), map.get(b))
         );
         for (Integer key : map.keySet()) {
-            pq.offer(key);
+            if (pq.size() < k) {
+                pq.offer(key);
+            } 
+            else if (map.get(key) > map.get(pq.peek())) {
+                pq.poll();
+                pq.offer(key);
+            }
         }
 
         for (int i = 0; i < k; i++) {
