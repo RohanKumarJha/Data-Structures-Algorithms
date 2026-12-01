@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0102-binary-tree-level-order-traversal) |
 | [0200-number-of-islands](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0994-rotting-oranges) |
 ## Matrix
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0102-binary-tree-level-order-traversal) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Design
 |  |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0102-binary-tree-level-order-traversal) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
