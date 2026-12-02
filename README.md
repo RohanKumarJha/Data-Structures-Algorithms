@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0200-number-of-islands](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0200-number-of-islands) |
 ## Heap (Priority Queue)
 |  |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0102-binary-tree-level-order-traversal) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Design
@@ -142,10 +144,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0102-binary-tree-level-order-traversal) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RohanKumarJha/Data-Structures-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
